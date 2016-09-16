@@ -1,0 +1,1 @@
+Moves the arm one position to the left, if possible.
